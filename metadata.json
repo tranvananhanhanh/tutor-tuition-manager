@@ -1,0 +1,6 @@
+{
+  "name": "Tutor Tuition Manager",
+  "description": "Quản lý học phí gia sư: theo dõi điểm danh học sinh và tự động tính toán tổng học phí hàng tháng.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
